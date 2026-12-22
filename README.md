@@ -1,17 +1,17 @@
 # 0x1nfra
 
-Building automated trading systems and tools.
+Backend-first engineer working on AI automation: agents, RAG, and the services behind them.
 
-## Currently
+## Selected projects
 
-Building **Profit-is-Profit** — position sizing engine for on-chain traders. Analyzes wallet balances to dynamically suggest profit-taking percentages: higher thresholds unlock aggressive compounding, lower balances trigger conservative de-risking.
-
-[github.com/0x1nfra/profit-is-profit](https://github.com/0x1nfra/profit-is-profit)
+- [**TongTong**](https://github.com/0x1nfra/tongtong-bill-splitting): bill splitting for group dining, with live updates and DuitNow QR payments
+- [**Siti**](https://github.com/0x1nfra/superteam-telegram-bot-bounty): Telegram onboarding bot built for Superteam Malaysia
+- [**Echo**](https://github.com/0x1nfra/echo-wallet-tracking): Solana wallet scoring and signal engine (paused)
 
 ## Stack
 
-Node · TypeScript · Python · MongoDB · PostgreSQL · Redis · Docker · HTML · CSS · React · Next.js · JavaScript · Linux
+Node · TypeScript · Python · FastAPI · MongoDB · PostgreSQL · Redis · Docker · HTML · CSS · React · Next.js · JavaScript · Linux
 
 ## Elsewhere
 
-Market liquidations on [X](https://twitter.com/0x1nfra)
+[X](https://twitter.com/0x1nfra)
